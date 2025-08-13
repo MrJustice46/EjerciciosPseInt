@@ -1,0 +1,44 @@
+Algoritmo Promedio_notas 
+	Definir Nota1_Materia1, Nota2_Materia1, Nota3_Materia1, promedio_Materia1 como real;
+	Definir Nota1_Materia2, Nota2_Materia2, Nota3_Materia2, promedio_Materia2 como real;
+	Definir Nota1_Materia3, Nota2_Materia3, Nota3_Materia3, promedio_Materia3 como real;
+	Definir promedio_general como real;
+	
+	Escribir "nota 1, materia 1"
+	leer Nota1_Materia1
+	Escribir "nota 2, materia 1"
+	leer Nota2_Materia1
+	Escribir "nota 3, materia 1"
+	leer Nota3_Materia1
+	promedio_Materia1<- (Nota1_Materia1 + Nota2_Materia1 + Nota3_Materia1) / 3
+	
+	escribir "el promedio de la materia 1 es: " promedio_Materia1
+	
+	Escribir "nota 1, materia 2"
+	leer Nota1_Materia2
+	Escribir "nota 2, materia 2"
+	leer Nota2_Materia2
+	Escribir "nota 3, materia 2"
+	leer Nota3_Materia2
+	promedio_Materia2 <- (Nota1_Materia2 + Nota2_Materia2 + Nota3_Materia2) / 3
+	
+	escribir "el promedio de la materia 2 es: " promedio_Materia2
+	
+	Escribir "nota 1, materia 3"
+	leer Nota1_Materia3
+	Escribir "nota 2, materia 3"
+	leer Nota2_Materia3
+	Escribir "nota 3, materia 3"
+	leer Nota3_Materia3
+	promedio_Materia3 <- ( Nota1_Materia3 + Nota2_Materia3 + Nota3_Materia3) / 3
+	
+	escribir "el promedio de la materia 3 es:" promedio_Materia3
+	
+	promedio_general<- (promedio_Materia1 + promedio_Materia2 + promedio_Materia3) / 3
+	Escribir "promedio materia 1 es:" promedio_Materia1
+	Escribir "promedio materia 2 es:" promedio_Materia2
+	Escribir "promedio materia 3 es:" promedio_Materia3
+	
+	Escribir "Promedio general es: ", promedio_general;	
+	
+FinAlgoritmo

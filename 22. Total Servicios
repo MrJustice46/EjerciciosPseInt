@@ -1,0 +1,19 @@
+Algoritmo TotalServicios
+	Definir consumo, totalPagar Como Real
+	
+	totalPagar <- 0
+	
+	Escribir "ingrese el valor del Gas: "
+	Leer consumo
+	totalPagar <- totalPagar + consumo
+	
+	Escribir "ingrese el valor del agua: "
+	Leer consumo
+	totalPagar <- totalPagar + consumo
+	
+	Escribir "ingrese el valor de la electricidad: "
+	Leer consumo
+	totalPagar <- totalPagar + consumo
+	
+	Escribir "el total a pagar por los servicios es de:", totalPagar
+FinAlgoritmo

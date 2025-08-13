@@ -1,0 +1,29 @@
+Algoritmo CaloriasSemana
+	Definir CaloriasLunes, CaloriasMartes, CaloriasMiercoles, CaloriasJueves, CaloriasViernes, CaloriasSabado, CaloriasDomingo, TotalSemana Como Real
+	
+	Escribir "Cuantas calorias consumio el dia lunes"
+	Leer CaloriasLunes
+	
+	Escribir "Cuantas calorias consumio el dia martes"
+	Leer CaloriasMartes
+	
+	Escribir "Cuantas calorias consumio el dia miercoles"
+	Leer CaloriasMiercoles
+	
+	Escribir "Cuantas calorias consumio el dia jueves"
+	Leer CaloriasJueves
+	
+	Escribir "Cuantas calorias consumio el dia viernes"
+	Leer CaloriasViernes
+	
+	Escribir "Cuantas calorias consumio el dia sabado"
+	Leer CaloriasSabado
+	
+	Escribir "Cuantas calorias consumio el dia domingo"
+	Leer CaloriasDomingo
+	
+	TotalSemana <- CaloriasLunes + CaloriasMartes + CaloriasMiercoles + CaloriasJueves + CaloriasViernes + CaloriasSabado + CaloriasDomingo
+	
+	Escribir "El total de calorias que consumió en toda la semana es de: ", TotalSemana
+	
+FinAlgoritmo

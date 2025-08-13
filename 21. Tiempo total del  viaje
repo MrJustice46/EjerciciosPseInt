@@ -1,0 +1,19 @@
+Algoritmo Tiempo_Total_De_Viaje
+	
+    Definir tiempo1, tiempo2, tiempo3, tiempoTotal Como Entero
+	
+    Escribir "Ingrese el tiempo que duro el tramo 1 en minutos:"
+    Leer tiempo1
+	
+    Escribir "Ingrese el tiempo que duro el tramo 2 en minutos:"
+    Leer tiempo2
+	
+    Escribir "Ingrese el tiempo que duro el tramo 3 en minutos:"
+    Leer tiempo3
+	
+    tiempoTotal <- tiempo1 + tiempo2 + tiempo3
+	
+    Escribir "El tiempo total del viaje es: ", tiempoTotal, " minutos"
+	
+FinAlgoritmo
+
